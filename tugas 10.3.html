@@ -1,0 +1,39 @@
+<html>
+    <body>
+        <div style="text-align: center;">
+            <button onclick="playPause()">Play/Pause</button>
+            <button onclick="makeBig()">Big</button>
+            <button onclick="makeSmall()">Small</button>
+            <button onclick="makeNormal()">Normal</button>
+            <br></br>
+            <video id="video" width="420">
+                <source src="ENHYPEN (엔하이픈) 'ParadoXXX Invasion' Official MV.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <script>
+            var myVideo= document.getElementById("video");
+
+            function playPause(){
+                if(myVideo.paused)
+                   myVideo.play;
+                else
+                   myVideo.pause;
+            }
+
+            function makeBig(){
+                myVideo.width = 600;
+            }
+
+            function makeSmall(){
+                myVideo.width = 300;
+            }
+
+            function makeNormal(){
+                myVideo.width = 500;
+            }
+        </script>
+
+        <p>Video courtesy of <a href="https://youtu.be/m7GJ11j2LrQ">ENHYPEN (엔하이픈) 'ParadoXXX Invasion' MV</a></p>
+    </body>
+</html>

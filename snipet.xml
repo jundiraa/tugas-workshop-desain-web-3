@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+    <CodeSnippet Format="1.0.0">
+        <Header>
+            <Title>Akar Kuadrat</Title>
+            <Author>Jundiah Indira Milka Tsauri</Author>
+            <Description>Menghitung akar dari 144</Description>
+            <Shortcut>hitungakar</Shortcut>
+        </Header>
+        <Snippet>
+            <Code Language="VB">
+                <![CDATA[Dim root = Math.Sqrt(144)]]>
+            </Code>
+        </Snippet>
+    </CodeSnippet>
+</CodeSnippets>
